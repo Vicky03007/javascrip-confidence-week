@@ -1,4 +1,4 @@
 let maleandfemaleWrestler = [["Seth","Randy","Solo"],
-                            ["Becky","Rhea,","AJ Lee"]];
+                            ["Becky","Rhea","AJ Lee"]];
 
-                            console.log(maleandfemaleWrestler);
+                            console.log(maleandfemaleWrestler[1]);
