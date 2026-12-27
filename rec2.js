@@ -6,5 +6,4 @@ function number(count) {
     console.log(count);
     number(count + 1);
 }
-
 number(1);
