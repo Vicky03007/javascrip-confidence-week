@@ -1,17 +1,17 @@
 class Car {
-    constructor(name, model, year) {
-        this.name = name;
+    constructor(brand, model, year) {
+        this.brand = brand;
         this.model = model;
         this.year = year;
 
     }
-    start() {
-        console.log(`${this.name} is starting and the year is ${this.year}`);
+    details() {
+        console.log(`${this.brand} is starting and the model is ${this.model} and then the years is ${this.year}`);
     }
 
 }
 
 
-let car1 = new Car("Toyota supra", "Toyota", 1997);
+let car1 = new Car("Toyota supra","Toyota", 1997);
 
-car1.start();
+car1.details();
